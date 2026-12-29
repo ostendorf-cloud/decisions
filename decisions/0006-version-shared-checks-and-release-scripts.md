@@ -12,8 +12,8 @@ About 25 scripts and their tests span up to 28 repositories and total about 146,
 ## Options
 
 - Adopting the tool in stages lets three repositories test it before the rest switch.
-- We rejected switching all repositories at once because one fault could affect them all.
-- We rejected keeping the copies because each fix would require changes in multiple repositories.
+- Switching all repositories at once could expose them all to the same fault. (Rejected)
+- Keeping the copies requires maintainers to apply each shared fix in multiple repositories. (Rejected)
 
 ## Decision
 

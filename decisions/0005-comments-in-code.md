@@ -12,8 +12,8 @@ Comments account for about 23% of the bytes in handwritten Go production code. R
 ## Options
 
 - Thinning comments as files change lets reviewers compare them with the code.
-- We rejected removing nearly all comments in one pass per repository because tools rely on some of them.
-- We rejected applying the rule only to new code because it leaves stale comments in existing files.
+- Removing nearly all comments in one pass per repository risks deleting comments that tools read. (Rejected)
+- Applying the rule only to new code leaves stale comments in existing files. (Rejected)
 
 ## Decision
 
